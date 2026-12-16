@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=OEtcdX
+GenericName=etcd Key-Value Store Config Auditor
+Comment=etcd configuration auditor — client/peer TLS, mTLS, RBAC, encryption-at-rest, pprof/metrics, data-dir, snapshots; CWE/ATT&CK, A–F grade & SARIF
+Exec=x-terminal-emulator -e bash -c "OEtcdX; echo; read -n1 -r -p 'Press any key to close...'"
+Icon=/usr/share/icons/Owl.png
+Terminal=false
+Categories=OScan;
+Keywords=OEtcdX;owlsec;etcd;kubernetes;tls;mtls;rbac;encryption;audit;
+StartupNotify=true

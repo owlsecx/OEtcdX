@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+
+# OEtcdX runtime config / output (written under ~/OEtcdX)
+/OEtcdX/
+
+# compiled binary
+OEtcdX
+
+# Editor / OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
